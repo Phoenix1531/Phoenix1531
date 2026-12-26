@@ -5,15 +5,9 @@
 I build with **AI** and **open-source tools**: shipping things, breaking things, and sharing what works.
 
 <!-- TTT:START -->
-<h3 align="center">Think you can beat me at tic-tac-toe?</h3>
+<h3 align="center">Nobody beats me at tic-tac-toe</h3>
 
-<p align="center"><a href="https://github.com/Phoenix1531"><img src="assets/ttt/sb-1-0-0-start.svg" alt="scoreboard" width="312" height="124"></a></p>
-
-<p align="center">
-<a href="https://github.com/Phoenix1531/Phoenix1531/blob/main/game/100-x---o----.md"><img src="assets/ttt/empty.svg" alt="empty" width="104" height="104"></a><a href="https://github.com/Phoenix1531/Phoenix1531/blob/main/game/100-ox-------.md"><img src="assets/ttt/empty.svg" alt="empty" width="104" height="104"></a><a href="https://github.com/Phoenix1531/Phoenix1531/blob/main/game/100---x-o----.md"><img src="assets/ttt/empty.svg" alt="empty" width="104" height="104"></a><br>
-<a href="https://github.com/Phoenix1531/Phoenix1531/blob/main/game/100-o--x-----.md"><img src="assets/ttt/empty.svg" alt="empty" width="104" height="104"></a><a href="https://github.com/Phoenix1531/Phoenix1531/blob/main/game/100-o---x----.md"><img src="assets/ttt/empty.svg" alt="empty" width="104" height="104"></a><a href="https://github.com/Phoenix1531/Phoenix1531/blob/main/game/100---o--x---.md"><img src="assets/ttt/empty.svg" alt="empty" width="104" height="104"></a><br>
-<a href="https://github.com/Phoenix1531/Phoenix1531/blob/main/game/100-----o-x--.md"><img src="assets/ttt/empty.svg" alt="empty" width="104" height="104"></a><a href="https://github.com/Phoenix1531/Phoenix1531/blob/main/game/100--o-----x-.md"><img src="assets/ttt/empty.svg" alt="empty" width="104" height="104"></a><a href="https://github.com/Phoenix1531/Phoenix1531/blob/main/game/100-----o---x.md"><img src="assets/ttt/empty.svg" alt="empty" width="104" height="104"></a>
-</p>
+<p align="center"><a href="#nobody-beats-me-at-tic-tac-toe"><img src="assets/ttt-demo.svg" alt="Arjun Kotha plays tic-tac-toe and never loses" width="360"></a></p>
 <!-- TTT:END -->
 
 
