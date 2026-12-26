@@ -1,0 +1,6 @@
+# agent / tool dot-folders
+.claude/
+.vscode/
+.idea/
+.DS_Store
+preview/
